@@ -35,6 +35,17 @@ The Configuration app, which sets the game up from your own copy and holds every
 
 <sub>Captured from the 0.1 release on a fresh install, before any game files were added.</sub>
 
+## Install
+
+[View all releases](../../releases)
+
+| Platform | Download | Run |
+|----------|----------|-----|
+| **Windows x64** | [Unchained-0.1.3-Windows-x64-Setup.exe](../../releases) | Run installer → launch Unchained |
+| **Linux x64** | [Unchained-0.1.3-Linux-x64.run](../../releases) | `chmod +x` → run installer |
+
+**You need:** your own copy of *Whiplash* for the original Xbox (USA), as a disc image (`.iso`) or its extracted files, and about 5 GB of free disk space.
+
 ## Where it's at
 
 Unchained started on **Sunday 15 November 2026** from the recompiler's game template. Two days later it plays the opening levels with sound, saves and controls on Windows and Linux, and about two thirds of the PC features on its list are in.
@@ -127,17 +138,6 @@ Whiplash turned out to be an unusual Xbox game, and the recompiler's runtime cou
 - **Saves:** the console's disc check now passes, so the game mounts its hard disk instead of reporting "a hard disk error".
 - **A sweep for missed pieces:** library functions the game calls but nobody had mapped (one misnamed), state the renderer took from the wrong place, and frame buffer addresses (the game was handed the same address for the front and back buffers).
 - **Widescreen pop-in:** with a wider field of view, lights, plants and props vanished near the screen's edges, because the game decided what to draw with its own 60° view. It now uses the same view as the picture.
-
-## Install
-
-[View all releases](../../releases)
-
-| Platform | Download | Run |
-|----------|----------|-----|
-| **Windows x64** | [Unchained-0.1.3-Windows-x64-Setup.exe](../../releases) | Run installer → launch Unchained |
-| **Linux x64** | [Unchained-0.1.3-Linux-x64.run](../../releases) | `chmod +x` → run installer |
-
-**You need:** your own copy of *Whiplash* for the original Xbox (USA), as a disc image (`.iso`) or its extracted files, and about 5 GB of free disk space.
 
 ### Windows
 
